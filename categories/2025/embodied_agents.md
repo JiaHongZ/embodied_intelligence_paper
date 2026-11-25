@@ -20,6 +20,9 @@
 - [Robust Geospatial Coordination of Multi-Agent Communications Networks Under Attrition](http://arxiv.org/abs/2512.02079v2)
   Jonathan S. Kent, Eliana Stefani, Brian Plancher
   Code: nan
+- [MADRA: Multi-Agent Debate for Risk-Aware Embodied Planning](http://arxiv.org/abs/2511.21460v2)
+  Junjian Wang, Lidan Zhao, Xi Sheryl Zhang
+  Code: nan
 - [Beyond Description: Cognitively Benchmarking Fine-Grained Action for Embodied Agents](http://arxiv.org/abs/2511.18685v3)
   Dayong Liu, Chao Xu, Weihong Chen, Suyu Zhang, Juncheng Wang, Jiankang Deng, Baigui Sun, Yang Liu
   Code: nan

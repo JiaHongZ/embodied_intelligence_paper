@@ -8,6 +8,9 @@
 - [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](http://arxiv.org/abs/2611.26293v1)
   Firas Al-Hafez, Davide Tateo, Oleg Kaidanov, Aditya Bhatt, Artur Zelik, Zhengyi Luo, Jan Peters
   Code: https://github.com/robfiras/loco-mujoco
+- [LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Whole-Body Control](http://arxiv.org/abs/2611.26293v2)
+  Firas Al-Hafez, Davide Tateo, Oleg Kaidanov, Aditya Bhatt, Artur Zelik, Zhengyi Luo, Jan Peters
+  Code: https://github.com/robfiras/loco-mujoco
 - [Arboreus: A Realistic Boreal Forest Simulator with Topographic Terrain and Satellite-Informed Parametric Tree Distributions](http://arxiv.org/abs/2611.22908v1)
   F. Labra Caso, A. Saradagi, A. Koval, G. Nikolakopoulos
   Code: nan
@@ -50,12 +53,12 @@
 - [Infant simulator with an embodied caregiver: Generating infant-perspective touch and vision during social interaction](http://arxiv.org/abs/2610.05997v1)
   Noemi Vaculinova, Matej Hoffmann
   Code: nan
-- [H-SPAR: Hydrodynamic-aware Simulation for Particle Transport and Autonomous Robots](http://arxiv.org/abs/2610.01985v1)
-  Navid Zarrabi, Nariman Yousefi, Sajad Saeedi
-  Code: https://github.com/naviiidz/h-spar-sim
 - [Continue, Abort, or Fall: Viability-Aware Policy Selection (VAPS) for Safe Humanoid Acrobatics](http://arxiv.org/abs/2610.01397v1)
   Siwei Ju, Lu Liu, Jan Peters, Oleg Arenz
   Code: nan
+- [H-SPAR: Hydrodynamic-aware Simulation for Particle Transport and Autonomous Robots](http://arxiv.org/abs/2610.01985v1)
+  Navid Zarrabi, Nariman Yousefi, Sajad Saeedi
+  Code: https://github.com/naviiidz/h-spar-sim
 
 ## September
 
@@ -122,11 +125,11 @@
 - [Improving path-tracking performance of an articulated tractor-trailer system using a non-linear kinematic model](http://arxiv.org/abs/2606.31889v1)
   Marina Murillo, Guido Sanchez, Nestor Deniz, Lucas Genzelis, Leonardo Giovanini
   Code: nan
-- [Domain Adaptation with Adaptive Imagination for Visual Reinforcement Learning under Limited Target Data](http://arxiv.org/abs/2606.30192v1)
-  Hyunwoo Park, Sang-Hyun Lee
-  Code: nan
 - [OmniCoT: A Benchmark for Global and Multi-Step Panoramic Reasoning](http://arxiv.org/abs/2606.30378v1)
   Haocong He, Chenfei Liao, Zichen Wen, Zihao Dongfang, Xu Zheng, Bin Ren, Chang Su, Zixin Zhang, Harold Haodong Chen, Hongfei Zhang, Weijia Li, Kailun Yang, Conghui He, Xuming Hu, Nicu Sebe, Linfeng Zhang
+  Code: nan
+- [Domain Adaptation with Adaptive Imagination for Visual Reinforcement Learning under Limited Target Data](http://arxiv.org/abs/2606.30192v1)
+  Hyunwoo Park, Sang-Hyun Lee
   Code: nan
 - [RobOralScan: Learning Active Intraoral Scanning for Robotic Dental Reconstruction](http://arxiv.org/abs/2606.26955v1)
   Jinhyung Lee, Haeun Yun, Siwon Kim, Gihyun Baek, Sungho Moon, Sehyun Hwang, Sunghoon Im
@@ -176,10 +179,10 @@
 - [Abstract Sim2Real through Approximate Information States](http://arxiv.org/abs/2604.15289v1)
   Yunfu Deng, Yuhao Li, Josiah P. Hanna
   Code: nan
-- [Sim-to-Real Transfer for Muscle-Actuated Robots via Generalized Actuator Networks](http://arxiv.org/abs/2604.09487v3)
+- [Sim-to-Real Transfer for Muscle-Actuated Robots via Generalized Actuator Networks](http://arxiv.org/abs/2604.09487v4)
   Jan Schneider, Mridul Mahajan, Le Chen, Simon Guist, Bernhard Schölkopf, Ingmar Posner, Dieter Büchler
   Code: nan
-- [Sim-to-Real Transfer for Muscle-Actuated Robots via Generalized Actuator Networks](http://arxiv.org/abs/2604.09487v4)
+- [Sim-to-Real Transfer for Muscle-Actuated Robots via Generalized Actuator Networks](http://arxiv.org/abs/2604.09487v3)
   Jan Schneider, Mridul Mahajan, Le Chen, Simon Guist, Bernhard Schölkopf, Ingmar Posner, Dieter Büchler
   Code: nan
 - [Robots that learn to evaluate models of collective behavior](http://arxiv.org/abs/2604.07303v1)
@@ -209,11 +212,11 @@
 - [Fire as a Service: Augmenting Robot Simulators with Thermally and Visually Accurate Fire Dynamics](http://arxiv.org/abs/2603.19063v1)
   Anton R. Wagner, Madhan Balaji Rao, Helge Wrede, Sören Pirk, Xuesu Xiao
   Code: nan
-- [Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors](http://arxiv.org/abs/2603.16233v1)
-  Ryosuke Hori, Jyun-Ting Song, Zhengyi Luo, Jinkun Cao, Soyong Shin, Hideo Saito, Kris Kitani
-  Code: nan
 - [ECHO: Edge-Cloud Humanoid Orchestration for Language-to-Motion Control](http://arxiv.org/abs/2603.16188v1)
   Haozhe Jia, Jianfei Song, Yuan Zhang, Honglei Jin, Youcheng Fan, Wenshuo Chen, Wei Zhang, Yutao Yue
+  Code: nan
+- [Ground Reaction Inertial Poser: Physics-based Human Motion Capture from Sparse IMUs and Insole Pressure Sensors](http://arxiv.org/abs/2603.16233v1)
+  Ryosuke Hori, Jyun-Ting Song, Zhengyi Luo, Jinkun Cao, Soyong Shin, Hideo Saito, Kris Kitani
   Code: nan
 - [HSImul3R: Physics-in-the-Loop Reconstruction of Simulation-Ready Human-Scene Interactions](http://arxiv.org/abs/2603.15612v1)
   Yukang Cao, Haozhe Xie, Fangzhou Hong, Long Zhuo, Zhaoxi Chen, Liang Pan, Ziwei Liu

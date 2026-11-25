@@ -239,6 +239,9 @@
 - [LHM-Humanoid: Learning a Unified Policy for Long-Horizon Humanoid Whole-Body Loco-Manipulation in Diverse Messy Environments](http://arxiv.org/abs/2508.16943v2)
   Haozhuo Zhang, Jingkai Sun, Michele Caprio, Jian Tang, Shanghang Zhang, Qiang Zhang, Wei Pan
   Code: nan
+- [CrafterDojo: An Integrated Research Suite for Building Open-Ended Embodied Agents in Crafter](http://arxiv.org/abs/2508.13530v2)
+  Junyeong Park, Hyeonseo Cho, Sungjin Ahn
+  Code: https://github.com/frechele/CrafterDojo
 - [Visual Perception Engine: Fast and Flexible Multi-Head Inference for Robotic Vision Tasks](http://arxiv.org/abs/2508.11584v3)
   Jakub Łucki, Jonathan Becktor, Georgios Georgakis, Rob Royce, Shehryar Khattak
   Code: nan
