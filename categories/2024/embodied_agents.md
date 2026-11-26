@@ -17,3 +17,9 @@
 - [A study on the effects of mixed explicit and implicit communications in human-artificial-agent interactions](http://arxiv.org/abs/2409.18745v6)
   Ana Christina Almada Campos, Bruno Vilhena Adorno
   Code: nan
+
+## June
+
+- [Safety-Critical Formation Control of Non-Holonomic Multi-Robot Systems in Communication-Limited Environments](http://arxiv.org/abs/2406.13707v4)
+  Vishrut Bohara, Siavash Farzan
+  Code: nan

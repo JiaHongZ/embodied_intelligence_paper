@@ -2,6 +2,9 @@
 
 ## November
 
+- [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](http://arxiv.org/abs/2611.34569v1)
+  Yinglei Zhu, Qin Li, Honghao Pan, Bozhao Wang, Binghui Xu, Jie Lu, Wentao Song, Xiyu Wang, Xinyu Zhu, Wei Liu, Xinjun Liu, Kai Lu, Huichan Zhao
+  Code: nan
 - [A Tutorial on Complementarity-Based Contact Models for Robotics](http://arxiv.org/abs/2611.26600v1)
   Onur Beker, A. René Geist, Michael Posa, Marc Toussaint, Justin Carpentier, Georg Martius
   Code: nan
