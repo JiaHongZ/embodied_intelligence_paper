@@ -1,5 +1,68 @@
 [
   {
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "authors": [
+      "Chenchen Jing",
+      "Hongli Guo",
+      "Huarong Jia",
+      "Tianwei Bai",
+      "Che Sun",
+      "Yang Liu",
+      "Chunhua Shen"
+    ],
+    "abstract": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbreak detection as self-supervised deviation modeling and learn generalizable deviation signals from benign data only. We propose SelfGuard, a self-supervised framework, which models benign multi-modal regularities and learns to score structured violations via controlled pseudo-harmful deviations. SelfGuard synthesizes pseudo-harmful samples via controlled transformations that target three signature cues, cross-modal semantic inconsistency, format manipulation, and semantic toxicity. It then learns complementary deviation statistics through multi-task self-supervised learning, including misalignment discrimination, reconstruction-based toxicity modeling, and contrastive format modeling. At inference, SelfGuard performs multi-view deviation estimation by aggregating task-specific deviation scores to identify departures from benign multi-modal regularities. Extensive experiments on various benchmarks show the effectiveness of our method. The code is available at https://github.com/jingchenchen/SelfGuard.",
+    "arxiv_id": "2611.41910v1",
+    "arxiv_url": "http://arxiv.org/abs/2611.41910v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41910v1",
+    "published_date": "2026-11-30",
+    "year": 2026,
+    "month": "November",
+    "category": "Robot Manipulation",
+    "code_url": "https://github.com/jingchenchen/SelfGuard"
+  },
+  {
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "authors": [
+      "Xueyi Liu",
+      "Haozhe Cui",
+      "Xizhe Feng",
+      "He Wang",
+      "Li Yi"
+    ],
+    "abstract": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrically constrained finger gaiting. The framework uses real-world experience to improve both the training simulator and the deployed controller. Offline human guidance and coarse-physics-guided analysis identify targeted corrections, which we optimize through physical trials to establish initial success. The resulting trajectories support learning a hybrid simulator with shared per-contact neural compensation, reducing contact-model mismatch and enabling policy refinement in simulation. The refined controller provides a stronger high-frequency feedback base, while its rollouts define a structured action representation for learning coordinated residual sequences through real-world reinforcement learning. This enables direct real-world optimization without further dynamics-model refinement. Across six dynamic and four slower tasks on two hand embodiments, mean success rises from 0% to 98% over 50 trials per task (all $\\geq 90\\%$, nine $\\geq 96\\%$, six 100%). Sustained rotation exceeds 20 minutes on selected tasks and 30 minutes ($268π$ radians) beyond pen spinning. Selected policies partially generalize zero-shot to new objects; 250-500 additional real-world rollouts yield 96-100% success on seven variants and 16+ minutes of continuous rotation on an eighth. These results suggest a practical sim-to-real path from zero success under direct transfer to reliable real-world execution of challenging, dynamic, contact-sensitive dexterous skills. Website: https://robopser.pages.dev/",
+    "arxiv_id": "2611.41908v1",
+    "arxiv_url": "http://arxiv.org/abs/2611.41908v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41908v1",
+    "published_date": "2026-11-30",
+    "year": 2026,
+    "month": "November",
+    "category": "Robot Manipulation",
+    "code_url": null
+  },
+  {
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "authors": [
+      "Shu Han",
+      "Bohan Li",
+      "Shuaiwei Wang",
+      "Gen Li",
+      "Hangyu Li",
+      "Yu Dong",
+      "Ji Wu",
+      "Hao Zhao",
+      "Xiaopeng Li"
+    ],
+    "abstract": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.",
+    "arxiv_id": "2611.41903v1",
+    "arxiv_url": "http://arxiv.org/abs/2611.41903v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41903v1",
+    "published_date": "2026-11-30",
+    "year": 2026,
+    "month": "November",
+    "category": "Embodied Foundation Models",
+    "code_url": null
+  },
+  {
     "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
     "authors": [
       "Meenal Parakh",
@@ -152564,6 +152627,24 @@
     "year": 2025,
     "month": "February",
     "category": "Robot Manipulation",
+    "code_url": null
+  },
+  {
+    "title": "ARENA: Adaptive Risk-aware Navigation for Autonomous Aerial Inspection",
+    "authors": [
+      "David-Alexandre Poissant",
+      "Alexis Lussier Desbiens",
+      "François Ferland",
+      "Louis Petit"
+    ],
+    "abstract": "Autonomous robotic outdoor inspection missions require balancing multiple conflicting objectives while navigating near dangerous obstacles. Current multi-objective path planning (MOPP) methods struggle to adapt to evolving risks like localization errors, weather, battery state, and communication issues. This letter presents the Adaptive Risk-aware Navigation (ARENA) MOPP approach for UAVs in complex 3D environments. This method enables online trajectory adaptation by optimizing safety, time, and energy consumption using a 4D NURBS representation and a genetic-based algorithm to generate the Pareto front, a novel semi-empirical energy consumption model for various flight situations, and a novel risk-aware voting algorithm ensuring adaptivity. Tests in multiple simulated environments and one real-world scenario demonstrate the planner's ability to produce diverse, optimized trajectories covering 88.4% $\\pm$ 5.5% of the range defined by high-fidelity benchmarks and a mean estimation error of 14% for power consumption. The ARENA framework enhances UAV autonomy and reliability in critical, evolving 3D missions. More details can be found at https://safirlab.github.io/research/arena/.",
+    "arxiv_id": "2502.19401v2",
+    "arxiv_url": "http://arxiv.org/abs/2502.19401v2",
+    "pdf_url": "https://arxiv.org/pdf/2502.19401v2",
+    "published_date": "2025-02-26",
+    "year": 2025,
+    "month": "February",
+    "category": "Robot Navigation",
     "code_url": null
   },
   {
