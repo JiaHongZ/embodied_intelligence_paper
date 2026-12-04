@@ -6,17 +6,59 @@ Automatically updated daily.
 
 ### Embodied Foundation Models
 
+- [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](http://arxiv.org/abs/2612.04926v1)
+  Bin Han, Zhexin Zhang, Zhixin Wu, Yangyang Xu, Jun Yu
+  Code: nan
+- [TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing](http://arxiv.org/abs/2612.04906v1)
+  Baojun Guo, Yingtian Xu, Yi Liu, Liangsong Lu, Qing Zhu, Ziqi Zhang, Siyuan Wang, Yuan Yin, Jiancheng Lai
+  Code: nan
+- [WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image](http://arxiv.org/abs/2612.00969v2)
+  Lifu Wei, Songhe Wang, Shixun Huang, Siyuan Chen, Heng Zhang, Weijia Zeng, Caoliwen Wang, Yuyang Wang, Kwang Moo Yi, Chuang Gan, Bo Dong, Xiao Cui, Chao Liu, David J. Miller, Peter Yichen Chen
+  Code: nan
 - [LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control](http://arxiv.org/abs/2611.41903v1)
   Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li, Yu Dong, Ji Wu, Hao Zhao, Xiaopeng Li
   Code: nan
 
 ### Robot Manipulation
 
+- [Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception](http://arxiv.org/abs/2612.04919v1)
+  Seung Hoon Jeong, Eric Minjun Kim, Hansol Ryu, Jeongho Noh, Ayoung Kim
+  Code: https://github.com/HFTshoon/post-grasp-retrieval.git
 - [SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection](http://arxiv.org/abs/2611.41910v1)
   Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun, Yang Liu, Chunhua Shen
   Code: https://github.com/jingchenchen/SelfGuard
 - [RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement](http://arxiv.org/abs/2611.41908v1)
   Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi
+  Code: nan
+
+### Vision-Language-Action
+
+- [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](http://arxiv.org/abs/2612.04953v1)
+  Kin Chit Chao, Shu Jui Chang, Di Wu
+  Code: nan
+- [Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA](http://arxiv.org/abs/2612.04922v1)
+  Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Linlin Yang, Xiaoyan Luo, Bo Zhang, Yan Wang, Baochang Zhang
+  Code: nan
+- [PAT: A Local Physical Agent That Teaches Its Own VLA](http://arxiv.org/abs/2612.04896v1)
+  Juyi Lin, Siyuan Ma, Yu Qi, Jingwu Luo, Xiaomeng Yang, Chence Yang, Sen Fang, Geng Yuan, Yanzhi Wang
+  Code: nan
+
+### Embodied Agents
+
+- [PingParty: Real-Time Coordination of Embodied Agent Teams](http://arxiv.org/abs/2612.04935v1)
+  Yunwei Jiang, Fanrui Zhang, Kang He, Zizhen Li, Jianwen Sun, Yukang Feng, Yufei Zheng, Hongyi Xin, Kaipeng Zhang
+  Code: nan
+
+### Other
+
+- [QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams](http://arxiv.org/abs/2612.04948v1)
+  Arsh Verma, Tejus Gupta, Jeff Schneider
+  Code: nan
+- [SimWorld as Policy: Reconstructed Worlds for Execution-Time Action Evaluation](http://arxiv.org/abs/2612.04911v1)
+  Libo Long, Rui Hu, Dejie Yang, Xibo Ding, Youyin Wang, Changxin He, Hongyi Yang, Chenhao Wang, Jianhua Xu, Rui Hui, Lin Ma, Chao Yang
+  Code: nan
+- [FERN: Fourier Evidential Regression Network for Robotic Information Gathering](http://arxiv.org/abs/2612.04879v1)
+  Sourav Raxit, Abdullah Al Redwan Newaz
   Code: nan
 
 ## Full Archive
