@@ -8,6 +8,9 @@
 - [Answer Set Networks: Casting Answer Set Programming into Deep Learning](http://arxiv.org/abs/2412.14814v2)
   Arseny Skryagin, Daniel Ochs, Philipp Deibert, Simon Kohaut, Devendra Singh Dhami, Kristian Kersting
   Code: nan
+- [PriorMotion: Generative Class-Agnostic Motion Prediction with Raster-Vector Motion Field Priors](http://arxiv.org/abs/2412.04020v4)
+  Kangan Qian, Jinyu Miao, Xinyu Jiao, Ziang Luo, Zheng Fu, Yining Shi, Yunlong Wang, Kun Jiang, Diange Yang
+  Code: https://github.com/curryqka/PriorMotion
 
 ## October
 
