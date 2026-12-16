@@ -1,5 +1,11 @@
 # Simulation and Sim2Real Papers (2026)
 
+## December
+
+- [27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions](http://arxiv.org/abs/2612.24621v1)
+  Chan-Jin Chung, Joshua Siegel, Shannan Palonis, Elmer Santos, Vijay John, Christopher Cartwright
+  Code: nan
+
 ## November
 
 - [Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain](http://arxiv.org/abs/2611.34569v1)
