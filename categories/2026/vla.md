@@ -23,6 +23,9 @@
 - [AnyContrast: Representing Anything with General-Purpose Contrastive Supervision](http://arxiv.org/abs/2612.11604v1)
   Xuanming Cui, Shlok Kumar Mishra, Wentao Bao, Aashu Singh, Zihao Wang, Xiangjun Fan, Jun Xiao, Ser-Nam Lim, Jianpeng Cheng
   Code: nan
+- [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](http://arxiv.org/abs/2612.04953v1)
+  Kin Chit Chao, Shu Jui Chang, Di Wu
+  Code: nan
 - [Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA](http://arxiv.org/abs/2612.04922v1)
   Canyu Chen, Yuguang Yang, Jianing Pang, Zhewen Tan, Cheng Chi, Chunyang Liu, Kehua Sheng, Linlin Yang, Xiaoyan Luo, Bo Zhang, Yan Wang, Baochang Zhang
   Code: nan
@@ -32,18 +35,12 @@
 - [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](http://arxiv.org/abs/2612.06252v2)
   Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg
   Code: nan
-- [System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots](http://arxiv.org/abs/2612.04953v1)
-  Kin Chit Chao, Shu Jui Chang, Di Wu
-  Code: nan
 - [Do Large VLMs Understand Spatial Relations? Benchmarking Omni-relation Spatial Understanding](http://arxiv.org/abs/2612.02015v3)
   Jiajing Zhou, Guoqing Ma, Shangpin Peng, Weinong Wang, Takashi Isobe, Jun Yu, Xin Li, Wenjie Pei
   Code: https://github.com/zhouzjj/CoSpatial-Bench
 
 ## November
 
-- [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](http://arxiv.org/abs/2611.34675v1)
-  Chenzhi Liu, Jiehong Lin, Wei Huang, Xuzhao Huang, Haoyuan Li, Yang Zhang, Junchao Huang, Chenyeyang Cai, Bo Wang, Kazuhiro Kosuge, Zhongrui Wang, Xiaojuan Qi
-  Code: nan
 - [FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving](http://arxiv.org/abs/2611.34658v1)
   Bo Leng, Baoyun Wang, Wenxin Wen, Ming Liu, Weiqi Zhang, Ran Yu, Chongfeng Wei, Zhuoren Li, Lu Xiong
   Code: nan
@@ -55,6 +52,9 @@
   Code: nan
 - [Escapingthe instruction blackhole of vision-language-action policies via optimal-transport wormholes](http://arxiv.org/abs/2611.34280v1)
   Xuetao Li, Chen Liu, Jing Wu, Sheng Liu, Miao Li
+  Code: nan
+- [RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution](http://arxiv.org/abs/2611.34675v1)
+  Chenzhi Liu, Jiehong Lin, Wei Huang, Xuzhao Huang, Haoyuan Li, Yang Zhang, Junchao Huang, Chenyeyang Cai, Bo Wang, Kazuhiro Kosuge, Zhongrui Wang, Xiaojuan Qi
   Code: nan
 - [CAPER: PartGround and PlanRefine for Reliable Manual-Guided Robotic Assembly Planning](http://arxiv.org/abs/2611.32986v1)
   Hanzhao Xi, Zhonghao Li, Suxuan Liu, Shanghan Zhou, Zesheng Chen, Qiufeng Wang, Yaran Chen
@@ -80,6 +80,9 @@
 - [Seeing Isn't Resolving: Visual and Linguistic Disambiguation with Conversational Grounding](http://arxiv.org/abs/2611.21183v1)
   Edoardo Cecchinato, Shun Inadumi, Angel García Contreras, Giuseppe Riccardi, Koichiro Yoshino
   Code: nan
+- [CARE-Drive: Coupled Alternating Refinement for Ego-trajectories](http://arxiv.org/abs/2611.15360v3)
+  Xiao Ma, Yijun Chen, Zhiquan Hu, Jicheng Zhao, Ran Ji, Yuming Li, Chuang Dai
+  Code: nan
 - [Is Your Robot's Memory Just a Clock? Temporal Shortcuts in Memory-Augmented VLA Policies](http://arxiv.org/abs/2611.14488v1)
   Chubin Zhang, Bo An
   Code: nan
@@ -95,10 +98,10 @@
 - [Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs](http://arxiv.org/abs/2611.06710v1)
   Muhammad Danish Waseem, Ahmed Ali-Eldin Hassan
   Code: nan
-- [Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks](http://arxiv.org/abs/2611.03168v1)
+- [Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks](http://arxiv.org/abs/2611.03168v2)
   Praveen Selvaraj, Lorenzo Uttini, Ville Kuosmanen
   Code: nan
-- [Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks](http://arxiv.org/abs/2611.03168v2)
+- [Rollout then Recycle: 3,718 Labelled Real-Robot Episodes from Benchmarking 7 Policies on 12 Tasks](http://arxiv.org/abs/2611.03168v1)
   Praveen Selvaraj, Lorenzo Uttini, Ville Kuosmanen
   Code: nan
 - [D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models](http://arxiv.org/abs/2611.03622v1)
@@ -206,14 +209,14 @@
 - [CAPABLE: Capability-Aware Policy Adaptation via Behavioral Latent Encoding](http://arxiv.org/abs/2610.11971v1)
   Mohammad Khoshnazar, Mohammad Dehghani Tezerjani, Deyuan Qu, Zhiyuan Gao, Yanxiang Zhan, Jeroen Schafer, Andrew Melnik, Qing Yang, Michael Beetz
   Code: nan
-- [ContourVLA: A Closed-Loop Perception-Action Contour Policy for Generalized Referring Expression Segmentation](http://arxiv.org/abs/2610.12107v1)
-  Ruicheng Zhang, Kaiwen Shen, Jiaqi Hou, Shuhan Yang, Junchao Huang, Kewei Zhang, Jun Zhou, Li Jiang, Shen Zhao
+- [Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement](http://arxiv.org/abs/2610.12369v1)
+  Kairui Hu, Siyuan Hu, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu
   Code: nan
 - [DVLA-RL++: Dual-Level Vision-Language Alignment with Reinforcement Learning Gating for Few-Shot Learning](http://arxiv.org/abs/2610.12095v1)
   Wenhao Li, Xianjing Meng, Qiangchang Wang, Zhongyi Han, Yilong Yin, Liqiang Nie
   Code: nan
-- [Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement](http://arxiv.org/abs/2610.12369v1)
-  Kairui Hu, Siyuan Hu, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu
+- [ContourVLA: A Closed-Loop Perception-Action Contour Policy for Generalized Referring Expression Segmentation](http://arxiv.org/abs/2610.12107v1)
+  Ruicheng Zhang, Kaiwen Shen, Jiaqi Hou, Shuhan Yang, Junchao Huang, Kewei Zhang, Jun Zhou, Li Jiang, Shen Zhao
   Code: nan
 - [Rephrase Before You Act: Characterizing and Mitigating Language Sensitivity in Vision-Language-Action Models](http://arxiv.org/abs/2610.10526v1)
   Mikey Watts, Yuchen Cui
@@ -733,6 +736,9 @@
   Code: nan
 - [Premover: Fast Vision-Language-Action Control via Early Execution During Instruction Delivery](http://arxiv.org/abs/2605.12160v2)
   Joonha Park, Jiseung Jeong, Taesik Gong
+  Code: nan
+- [RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark](http://arxiv.org/abs/2605.10921v2)
+  Huashuo Lei, Wenxuan Song, Huarui Zhang, Jieyuan Pei, Jiayi Chen, Haodong Yan, Han Zhao, Pengxiang Ding, Jiawen Wen, Zhipeng Zhang, Lida Huang, Donglin Wang, Yan Wang, Haoang Li
   Code: nan
 - [MobileEgo Anywhere: Open Infrastructure for long horizon egocentric data on commodity hardware](http://arxiv.org/abs/2605.05945v7)
   Senthil Palanisamy, Abhishek Anand, Satpal Singh Rathore, Pratyush Patnaik, Shubhanshu Khatana, Ekaksh Janweja
