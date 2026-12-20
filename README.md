@@ -138,9 +138,6 @@ Automatically updated daily.
 - [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](http://arxiv.org/abs/2612.20864v2)
   Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun, Bokui Chen, Xingxing Zuo, Hanqing Cui, Yufei Jia
   Code: nan
-- [Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data](http://arxiv.org/abs/2612.19892v2)
-  Renming Huang, Junxi Lai, Cewu Lu, Panpan Cai
-  Code: nan
 
 ### Robot Manipulation
 
@@ -234,14 +231,17 @@ Automatically updated daily.
 - [MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand](http://arxiv.org/abs/2612.26945v1)
   Xiyue Dong, Ke Zhang, Jie Tan, Lixin Xu, Jiaju Yin, Menghao Yin, Senming Tan, Renjing Xu
   Code: nan
-- [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](http://arxiv.org/abs/2612.26856v1)
-  GigaBrain Team, Angen Ye, Guan Huang, Hengyu Zhong, Kai Liu, Lv Feng, Pengfei Yi, Weijie Ke, Xiaofeng Wang, Xinze Chen, Yang Wang, Yifei Nie, Yun Ye, Zheng Zhu
+- [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](http://arxiv.org/abs/2612.26675v1)
+  Zhonghao Yan, Hao Chen, Nuowei Han, Di Wu, Xuheng Zhang, Odin Zhang, Peng Jia, Pheng-Ann Heng
   Code: nan
 - [Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments](http://arxiv.org/abs/2612.26796v1)
   Aydin Saberi, Maryam Hosseini, Arash Mohammadi
   Code: nan
 - [Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation](http://arxiv.org/abs/2612.26742v1)
   Xingping Chen, Zihao Mo, Yimin Chen, Yu Lu, Zhanghui Kuang, Guanbin Li
+  Code: nan
+- [GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation](http://arxiv.org/abs/2612.26856v1)
+  GigaBrain Team, Angen Ye, Guan Huang, Hengyu Zhong, Kai Liu, Lv Feng, Pengfei Yi, Weijie Ke, Xiaofeng Wang, Xinze Chen, Yang Wang, Yifei Nie, Yun Ye, Zheng Zhu
   Code: nan
 - [Conformal Prediction for Reliable Visual Place Recognition](http://arxiv.org/abs/2612.26890v1)
   Amanuel S. Gebreyesus, Amr Alkhatib, Stephanie Lowry
@@ -251,9 +251,6 @@ Automatically updated daily.
   Code: nan
 - [Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control](http://arxiv.org/abs/2612.26909v1)
   Qihang Chen, Tengjie Li, Hongwei Lu, Shikui Tu
-  Code: nan
-- [Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](http://arxiv.org/abs/2612.26675v1)
-  Zhonghao Yan, Hao Chen, Nuowei Han, Di Wu, Xuheng Zhang, Odin Zhang, Peng Jia, Pheng-Ann Heng
   Code: nan
 - [WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?](http://arxiv.org/abs/2612.24678v1)
   Guodong Du, Wanyu Lin
@@ -288,8 +285,8 @@ Automatically updated daily.
 - [How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences](http://arxiv.org/abs/2612.24717v1)
   Nuno Ferreira Duarte, Jose Santos-Victor
   Code: nan
-- [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1)
-  Wenrui Xie, Ziyu Wan, Jialong Li, Davide Tateo, Maj Stenmark, Lin Zhao, Volker Krueger
+- [FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications](http://arxiv.org/abs/2612.24759v1)
+  Cedric Le Gentil, Katya M. Papais, Daniil Lisus, Stefan Leutenegger, Timothy D. Barfoot
   Code: nan
 - [PokeBot: Physics-Ready Digital Twins from a Phone and a Poke](http://arxiv.org/abs/2612.25144v1)
   Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir, Homanga Bharadhwaj
@@ -303,8 +300,8 @@ Automatically updated daily.
 - [RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation](http://arxiv.org/abs/2612.24939v1)
   Jixin Yan, Simon Sinong Zhan, Yiyan Peng, Feishi Wang, Changhe Chen, Xiangyu Shi, Philip Wang, Ruohan Zhang, Manling Li, Qi Zhu
   Code: nan
-- [FROG: A Field Report on Odometer & Gyroscope Odometry for Automotive Applications](http://arxiv.org/abs/2612.24759v1)
-  Cedric Le Gentil, Katya M. Papais, Daniil Lisus, Stefan Leutenegger, Timothy D. Barfoot
+- [Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors](http://arxiv.org/abs/2612.24864v1)
+  Wenrui Xie, Ziyu Wan, Jialong Li, Davide Tateo, Maj Stenmark, Lin Zhao, Volker Krueger
   Code: nan
 - [Mind the Cache: Agentic KV Memory Control for World Action Models](http://arxiv.org/abs/2612.24836v1)
   Junyan Wang, Zheyuan Liu, Bo Miao, Kangyi Ji, Qi Chen, Yang Bai, Bingzhang Hu, Xinyu Zhang, Feng Zheng, Anton van den Hengel, Dong Gong
@@ -369,11 +366,11 @@ Automatically updated daily.
 - [LORE: Streaming 3D Reconstruction with Local Recurrent Memory](http://arxiv.org/abs/2612.26849v1)
   Haolong Li, Joerg Stueckler
   Code: nan
-- [RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation](http://arxiv.org/abs/2612.24555v1)
-  Shiyuan Yang, Zhijia Tao, Borong Zhang, Zelin Wang, Qingbiao Li
-  Code: nan
 - [Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control](http://arxiv.org/abs/2612.24638v1)
   Hang Zhou, Zhenqi Wei, Peiwen Lin, Chuang Wang
+  Code: nan
+- [RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation](http://arxiv.org/abs/2612.24555v1)
+  Shiyuan Yang, Zhijia Tao, Borong Zhang, Zelin Wang, Qingbiao Li
   Code: nan
 - [Navigating Experts, Merging Online: LoRA Retrieval and Fusion for Continual Adaptation in Semantic Segmentation](http://arxiv.org/abs/2612.24711v1)
   Michele Antonazzi, Alejandra C. Hernandez, Waqas Ali, José Araujo, Yixi Cai, Olov Andersson, Patric Jensfelt
@@ -507,14 +504,14 @@ Automatically updated daily.
 - [Embodied-AD: Industrial Anomaly Detection through Robotic View Acquisition](http://arxiv.org/abs/2612.24290v2)
   Xi Jiang, Zesheng Yang, Bingzhang Hu, Feng Zheng
   Code: nan
-- [Toward Accessible Surgical Robotics Research: Wrist-Mapped Teleoperation of a 7-DoF Industrial Manipulator](http://arxiv.org/abs/2612.24847v1)
-  Lou Genoud, Richard Clough, Etienne Burdet, Joshua Brown
+- [FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients](http://arxiv.org/abs/2612.24852v1)
+  Ivana Ragusa, Pasquale Vitale, Lorenzo Rettori, Laura Fiorini, Antonio Ferritto, Stefania D'Agostini, Manuele Bonaccorsi, Erika Rovini, Filippo Cavallo
   Code: nan
 - [Space-Time Robustness and Synthesis for Event-Based Signal Temporal Logic](http://arxiv.org/abs/2612.24940v1)
   Bo-Ruei Huang, Hadas Kress-Gazit
   Code: nan
-- [FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients](http://arxiv.org/abs/2612.24852v1)
-  Ivana Ragusa, Pasquale Vitale, Lorenzo Rettori, Laura Fiorini, Antonio Ferritto, Stefania D'Agostini, Manuele Bonaccorsi, Erika Rovini, Filippo Cavallo
+- [Toward Accessible Surgical Robotics Research: Wrist-Mapped Teleoperation of a 7-DoF Industrial Manipulator](http://arxiv.org/abs/2612.24847v1)
+  Lou Genoud, Richard Clough, Etienne Burdet, Joshua Brown
   Code: nan
 
 ## Full Archive
