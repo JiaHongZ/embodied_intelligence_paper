@@ -287,6 +287,9 @@
 - [Diffusion Models are Open-World Affordance Learners: Leveraging Generative Priors for 3D Affordance Learning](http://arxiv.org/abs/2508.01651v2)
   Hanqing Wang, Zhenhao Zhang, Kaiyang Ji, Mingyu Liu, Wenti Yin, yuchao chen, Zhirui Liu, Xiangyu Zeng, Tianxiang Gui, Hangxing Zhang, Jiahao Yuan, Zhiqing Cui, Jiaxin Liu, Zhiyuan Ma, Hui Xiong
   Code: https://github.com/hq-King/DAG}}
+- [Diffusion Models are Open-World Affordance Learners: Leveraging Generative Priors for 3D Affordance Learning](http://arxiv.org/abs/2508.01651v3)
+  Hanqing Wang, Zhenhao Zhang, Kaiyang Ji, Mingyu Liu, Wenti Yin, yuchao chen, Zhirui Liu, Xiangyu Zeng, Tianxiang Gui, Hangxing Zhang, Jiahao Yuan, Zhiqing Cui, Jiaxin Liu, Zhiyuan Ma, Hui Xiong
+  Code: https://github.com/hq-King/DAG}}
 
 ## July
 

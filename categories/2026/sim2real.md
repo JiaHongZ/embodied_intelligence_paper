@@ -2,6 +2,12 @@
 
 ## December
 
+- [From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery](http://arxiv.org/abs/2612.35238v1)
+  Shihe Zhou, Yichao Zhong, Haoguang Mai, Zhiqiang Zhang, Hongyang Li, Zhenjie Yang
+  Code: nan
+- [RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](http://arxiv.org/abs/2612.34831v1)
+  Andrea Protopapa, Gabriele Tiboni, Julien Vandaele, Tatiana Tommasi, Raffaello Camoriano, Christian Duriez, Giuseppe Averta
+  Code: nan
 - [27 Years of Robofest: Design Principles and an AI-Era Framework for Pre-College Autonomous Robotics Competitions](http://arxiv.org/abs/2612.24621v1)
   Chan-Jin Chung, Joshua Siegel, Shannan Palonis, Elmer Santos, Vijay John, Christopher Cartwright
   Code: nan
@@ -26,11 +32,11 @@
 - [Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation](http://arxiv.org/abs/2611.12818v1)
   Amit Manicka, Laurent Coulon, Darwin Ang, Michael Loushin, Timothy M. Kowalewski
   Code: nan
-- [VisionSIM: Beyond Idealized Sensors - A Multi-Modal Simulator for Robot Perception](http://arxiv.org/abs/2611.08368v1)
-  Sacha Jungerman, Kaustubh Sadekar, Avery Gump, Sriram Narayanan, Shantanu Gupta, Bhuyashi Deka, Srinivasa Narasimhan, Atul Ingle, Mohit Gupta
-  Code: nan
 - [Educational robotics beyond ROS: a custom library for direct transfer of Webots controllers in the Turtlebot3](http://arxiv.org/abs/2611.08142v1)
   Jaime P. Pérez-Moro, Alejandro Romero, Hector Quintian, Francisco Bellas
+  Code: nan
+- [VisionSIM: Beyond Idealized Sensors - A Multi-Modal Simulator for Robot Perception](http://arxiv.org/abs/2611.08368v1)
+  Sacha Jungerman, Kaustubh Sadekar, Avery Gump, Sriram Narayanan, Shantanu Gupta, Bhuyashi Deka, Srinivasa Narasimhan, Atul Ingle, Mohit Gupta
   Code: nan
 - [KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge](http://arxiv.org/abs/2611.03091v1)
   Nicklas Sohm, Aswin Ramachandran, Raffaello D'Andrea
@@ -56,18 +62,18 @@
 - [Micro Neural Policies for Safe Real-Time Robotic Control](http://arxiv.org/abs/2610.08541v1)
   Hongpeng Cao, Riccardo Curcio, Daniele Ottaviano, Marco Caccamo
   Code: nan
-- [ArtifactArena: Evaluating Models by What They Build in the Physical World](http://arxiv.org/abs/2610.06511v1)
-  Kushagra Tiwary*, David Mayo*, Nikhil Behari, Xiangzhou Sun, Abdulrahman Alabdulkareem, Isaac Galatzer-Levy, Boris Katz, Brian Cheung
-  Code: nan
 - [Infant simulator with an embodied caregiver: Generating infant-perspective touch and vision during social interaction](http://arxiv.org/abs/2610.05997v1)
   Noemi Vaculinova, Matej Hoffmann
   Code: nan
-- [Continue, Abort, or Fall: Viability-Aware Policy Selection (VAPS) for Safe Humanoid Acrobatics](http://arxiv.org/abs/2610.01397v1)
-  Siwei Ju, Lu Liu, Jan Peters, Oleg Arenz
+- [ArtifactArena: Evaluating Models by What They Build in the Physical World](http://arxiv.org/abs/2610.06511v1)
+  Kushagra Tiwary*, David Mayo*, Nikhil Behari, Xiangzhou Sun, Abdulrahman Alabdulkareem, Isaac Galatzer-Levy, Boris Katz, Brian Cheung
   Code: nan
 - [H-SPAR: Hydrodynamic-aware Simulation for Particle Transport and Autonomous Robots](http://arxiv.org/abs/2610.01985v1)
   Navid Zarrabi, Nariman Yousefi, Sajad Saeedi
   Code: https://github.com/naviiidz/h-spar-sim
+- [Continue, Abort, or Fall: Viability-Aware Policy Selection (VAPS) for Safe Humanoid Acrobatics](http://arxiv.org/abs/2610.01397v1)
+  Siwei Ju, Lu Liu, Jan Peters, Oleg Arenz
+  Code: nan
 
 ## September
 

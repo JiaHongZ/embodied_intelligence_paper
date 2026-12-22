@@ -203,6 +203,9 @@
 - [Deductive Logic in Language Models: Horizontal vs Vertical Reasoning](http://arxiv.org/abs/2510.09340v2)
   Davide Maltoni, Matteo Ferrara
   Code: nan
+- [Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning](http://arxiv.org/abs/2510.09497v3)
+  Noah Barnes, Ji Woong Kim, Lingyun Di, Hannah Qu, Anuruddha Bhattacharjee, Miroslaw Janowski, Dheeraj Gandhi, Bailey Felix, Shaopeng Jiang, Olivia Young, Mark Fuge, Ryan D. Sochol, Jeremy D. Brown, Axel Krieger
+  Code: nan
 - [Terrain-Aided Navigation Without Raycasting: A Sliding Grid Approach for Point Cloud Processing](http://arxiv.org/abs/2510.06470v2)
   Abdülbaki Şanlan, Fatih Erol, Murad Abu-Khalaf, Emre Koyuncu
   Code: nan
