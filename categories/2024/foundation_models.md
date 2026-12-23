@@ -5,6 +5,9 @@
 - [From Pixels to Predicates: Learning Symbolic World Models via Pretrained Vision-Language Models](http://arxiv.org/abs/2501.00296v4)
   Ashay Athalye, Nishanth Kumar, Tom Silver, Yichao Liang, Jiuguang Wang, Tomás Lozano-Pérez, Leslie Pack Kaelbling
   Code: nan
+- [Prompting Depth Anything for 4K Resolution Accurate Metric Depth Estimation](http://arxiv.org/abs/2412.14015v5)
+  Haotong Lin, Sida Peng, Jingxiao Chen, Songyou Peng, Jiaming Sun, Minghuan Liu, Hujun Bao, Jiashi Feng, Xiaowei Zhou, Bingyi Kang
+  Code: nan
 - [Enabling Energy-Efficient Simultaneous Multi-Task Reinforcement Learning through Spiking Neural Networks with Active Dendrites for Bio-inspired Generalist Agents](http://arxiv.org/abs/2412.04847v2)
   Rachmad Vidya Wicaksana Putra, Avaneesh Devkota, Muhammad Shafique
   Code: nan

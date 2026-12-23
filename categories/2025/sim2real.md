@@ -26,6 +26,9 @@
 
 ## September
 
+- [APREBot: Active Perception System for Reflexive Evasion Robot](http://arxiv.org/abs/2509.24733v2)
+  Zihao Xu, Kuankuan Sima, Junhao Deng, Zixuan Zhuang, Chunzheng Wang, Ce Hao, Jin Song Dong
+  Code: nan
 - [RAPTOR: A Foundation Policy for Quadrotor Control](http://arxiv.org/abs/2509.11481v2)
   Jonas Eschmann, Dario Albani, Giuseppe Loianno
   Code: nan

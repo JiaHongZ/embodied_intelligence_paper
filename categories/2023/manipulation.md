@@ -5,6 +5,9 @@
 - [SVGDreamer: Text Guided SVG Generation with Diffusion Model](http://arxiv.org/abs/2312.16476v7)
   Ximing Xing, Haitao Zhou, Chuang Wang, Jing Zhang, Dong Xu, Qian Yu
   Code: nan
+- [Gradient Shaping for Multi-Constraint Safe Reinforcement Learning](http://arxiv.org/abs/2312.15127v2)
+  Yihang Yao, Zuxin Liu, Zhepeng Cen, Peide Huang, Tingnan Zhang, Wenhao Yu, Ding Zhao
+  Code: nan
 
 ## August
 
