@@ -2,12 +2,15 @@
 
 ## December
 
-- [RANGER: A Monocular Zero-Shot Semantic Navigation Framework through Visual Contextual Adaptation](http://arxiv.org/abs/2512.24212v3)
-  Ming-Ming Yu, Yi Chen, Börje F. Karlsson, Wenjun Wu
+- [TeleWorld: Towards Dynamic Multimodal Synthesis with a 4D World Model](http://arxiv.org/abs/2601.00051v2)
+  Yabo Chen, Yuanzhi Liang, Zixiao Gu, Jiepeng Wang, Tian Li, Wei Li, Weichen Li, Zuoxin Li, Tingxi Chen, Junfei Cheng, Yuyang Huang, Zicheng Jiang, Guangce Liu, Jialun Liu, Junqi Liu, Haoyuan Wang, Qizhen Weng, Xuan'er Wu, Xunzhi Xiang, Xiaoyan Yang, Xin Zhang, Shiwen Zhang, Junyu Zhou, Chengcheng Zhou, Haibin Huang, Chi Zhang, Xuelong Li
   Code: nan
 - [What Drives Success in Physical Planning with Joint-Embedding Predictive World Models?](http://arxiv.org/abs/2512.24497v4)
   Basile Terver, Tsung-Yen Yang, Jean Ponce, Adrien Bardes, Yann LeCun
   Code: https://github.com/facebookresearch/jepa-wms
+- [RANGER: A Monocular Zero-Shot Semantic Navigation Framework through Visual Contextual Adaptation](http://arxiv.org/abs/2512.24212v3)
+  Ming-Ming Yu, Yi Chen, Börje F. Karlsson, Wenjun Wu
+  Code: nan
 - [Learning to Feel the Future: DreamTacVLA for Contact-Rich Manipulation](http://arxiv.org/abs/2512.23864v3)
   Guo Ye, Zexi Zhang, Xu Zhao, Shang Wu, Haoran Lu, Shihan Lu, Han Liu
   Code: nan

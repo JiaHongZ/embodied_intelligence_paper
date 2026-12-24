@@ -14,3 +14,9 @@
 - [RAYEN: Imposition of Hard Convex Constraints on Neural Networks](http://arxiv.org/abs/2307.08336v3)
   Jesus Tordesillas, Victor Klemm, Jonathan P. How, Marco Hutter
   Code: https://github.com/leggedrobotics/rayen
+
+## June
+
+- [PartSLAM: Unsupervised Part-based Scene Modeling for Fast Succinct Map Matching](http://arxiv.org/abs/2306.10782v6)
+  Shogo Hanada, Kanji Tanaka
+  Code: nan

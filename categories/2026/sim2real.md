@@ -2,6 +2,12 @@
 
 ## December
 
+- [LATCH: Sim-to-Real Visual-Force Learning to Assemble a Terminal into a Connector Housing with Recovery](http://arxiv.org/abs/2612.38887v1)
+  Jaehyeok Oh, Yongmyeong Kwon, Joonhee Ryoo, Minho Hwang
+  Code: nan
+- [Generalizable Racing at the Limit Directly from Hardware Interaction via Reinforcement Learning](http://arxiv.org/abs/2612.38754v1)
+  Devdutt Subhasish, Henrik Hose, Bernd Frauenknecht, Sebastian Trimpe
+  Code: https://github.com/dsubhasish09/Infoprop-JAX
 - [From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery](http://arxiv.org/abs/2612.35238v1)
   Shihe Zhou, Yichao Zhong, Haoguang Mai, Zhiqiang Zhang, Hongyang Li, Zhenjie Yang
   Code: nan
@@ -32,11 +38,11 @@
 - [Simulating Vein Compressibility for Ultrasound-Guided Femoral Access: Speed, Accuracy, and Phantom Validation](http://arxiv.org/abs/2611.12818v1)
   Amit Manicka, Laurent Coulon, Darwin Ang, Michael Loushin, Timothy M. Kowalewski
   Code: nan
-- [Educational robotics beyond ROS: a custom library for direct transfer of Webots controllers in the Turtlebot3](http://arxiv.org/abs/2611.08142v1)
-  Jaime P. Pérez-Moro, Alejandro Romero, Hector Quintian, Francisco Bellas
-  Code: nan
 - [VisionSIM: Beyond Idealized Sensors - A Multi-Modal Simulator for Robot Perception](http://arxiv.org/abs/2611.08368v1)
   Sacha Jungerman, Kaustubh Sadekar, Avery Gump, Sriram Narayanan, Shantanu Gupta, Bhuyashi Deka, Srinivasa Narasimhan, Atul Ingle, Mohit Gupta
+  Code: nan
+- [Educational robotics beyond ROS: a custom library for direct transfer of Webots controllers in the Turtlebot3](http://arxiv.org/abs/2611.08142v1)
+  Jaime P. Pérez-Moro, Alejandro Romero, Hector Quintian, Francisco Bellas
   Code: nan
 - [KlaskTron-IL: A Contact-Rich Adversarial Imitation Learning Benchmark with a Validated Sim-to-Real Bridge](http://arxiv.org/abs/2611.03091v1)
   Nicklas Sohm, Aswin Ramachandran, Raffaello D'Andrea
@@ -62,11 +68,11 @@
 - [Micro Neural Policies for Safe Real-Time Robotic Control](http://arxiv.org/abs/2610.08541v1)
   Hongpeng Cao, Riccardo Curcio, Daniele Ottaviano, Marco Caccamo
   Code: nan
-- [Infant simulator with an embodied caregiver: Generating infant-perspective touch and vision during social interaction](http://arxiv.org/abs/2610.05997v1)
-  Noemi Vaculinova, Matej Hoffmann
-  Code: nan
 - [ArtifactArena: Evaluating Models by What They Build in the Physical World](http://arxiv.org/abs/2610.06511v1)
   Kushagra Tiwary*, David Mayo*, Nikhil Behari, Xiangzhou Sun, Abdulrahman Alabdulkareem, Isaac Galatzer-Levy, Boris Katz, Brian Cheung
+  Code: nan
+- [Infant simulator with an embodied caregiver: Generating infant-perspective touch and vision during social interaction](http://arxiv.org/abs/2610.05997v1)
+  Noemi Vaculinova, Matej Hoffmann
   Code: nan
 - [H-SPAR: Hydrodynamic-aware Simulation for Particle Transport and Autonomous Robots](http://arxiv.org/abs/2610.01985v1)
   Navid Zarrabi, Nariman Yousefi, Sajad Saeedi
@@ -86,14 +92,14 @@
 - [Markerless Multi-Modal Autonomous Robotic Inspection of Large Space Structures](http://arxiv.org/abs/2609.29644v1)
   Juan De Dios Alfaro, Arturo Ríos, David Rodríguez-Martínez, Carlos Pérez-del-Pulgar
   Code: nan
-- [Visuomotor Robotic Pruning in Planar Orchards Using Hybrid Reinforcement Learning](http://arxiv.org/abs/2609.24906v1)
-  Abhinav Jain, Cindy Grimm, Stefan Lee
-  Code: nan
 - [Uranus: Building the Next-Generation Simulation Infrastructure for Embodied AI](http://arxiv.org/abs/2609.24815v1)
   Wenkang Qin, Yukun Zhou, Noah Shen, Jisong Cai, Dongxiao Mao, Baicheng Li, Yue Zhang, Wei Sui
   Code: nan
 - [Uranus: Building the Next-Generation Simulation Infrastructure for Embodied AI](http://arxiv.org/abs/2609.24815v2)
   Wenkang Qin, Yukun Zhou, Noah Shen, Jisong Cai, Dongxiao Mao, Baicheng Li, Yue Zhang, Wei Sui
+  Code: nan
+- [Visuomotor Robotic Pruning in Planar Orchards Using Hybrid Reinforcement Learning](http://arxiv.org/abs/2609.24906v1)
+  Abhinav Jain, Cindy Grimm, Stefan Lee
   Code: nan
 - [A Novel Path-Tracking Algorithm for Automated Tractor-Trailer Forward and Backward Maneuvers](http://arxiv.org/abs/2609.21718v3)
   Alexandre Lombard, Florent Perronnet, Théo Rigal, Nicolas Gaud, Abdeljalil Abbas-Turki
