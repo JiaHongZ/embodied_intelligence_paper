@@ -17,3 +17,9 @@
 - [A Survey on Decentralized Federated Learning](http://arxiv.org/abs/2308.04604v2)
   Edoardo Gabrielli, Anthony Di Pietro, Dario Fenoglio, Giovanni Pica, Gabriele Tolomei
   Code: nan
+
+## May
+
+- [AutoRecon: Automated 3D Object Discovery and Reconstruction](http://arxiv.org/abs/2305.08810v2)
+  Yuang Wang, Xingyi He, Sida Peng, Haotong Lin, Hujun Bao, Xiaowei Zhou
+  Code: nan
