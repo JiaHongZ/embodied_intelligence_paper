@@ -153,6 +153,9 @@ Automatically updated daily.
 - [ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning](http://arxiv.org/abs/2612.37085v1)
   Yuxuan Xiao, Changtong Chen, Yao Li, Shuai Shao, Weikai Shi, Zhimeng Zhao, Meng Wang, Ruoyu Pang, Jianmin Ji, Yanyong Zhang
   Code: nan
+- [Ego4Wrist: What the Wrist Sees from Egocentric Videos](http://arxiv.org/abs/2612.37306v1)
+  Tomoya Kaichi, Daichi Yashima, Ryosuke Watanabe, Koki Seno, Komei Sugiura, Jeffrey Ichnowski
+  Code: nan
 - [RAP: Resolution-Aware World-Model Planning via Error-Guided Early Stopping](http://arxiv.org/abs/2612.37619v1)
   Bo Yan, Qianhong Zhao, Peng Wang, Chen Chen, Huiyuan Chen, Song Wang
   Code: nan
@@ -176,9 +179,6 @@ Automatically updated daily.
   Code: nan
 - [When World Models Stall: Execution-Conditioned Planning in Latent Space](http://arxiv.org/abs/2612.37206v1)
   Chen Lin, Hongwei Wang, Yiyang Tu, Jiacheng Zhou, Shuangkang Fang, Bin Li
-  Code: nan
-- [Ego4Wrist: What the Wrist Sees from Egocentric Videos](http://arxiv.org/abs/2612.37306v1)
-  Tomoya Kaichi, Daichi Yashima, Ryosuke Watanabe, Koki Seno, Komei Sugiura, Jeffrey Ichnowski
   Code: nan
 - [MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation](http://arxiv.org/abs/2612.34555v1)
   Yi Lu, Tianyu Xiong, Qiu Shen, Xun Cao
@@ -222,14 +222,14 @@ Automatically updated daily.
 - [PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots](http://arxiv.org/abs/2612.34892v1)
   Yuchen Wang, Jiangtao Kong, Yandong Luo, Fujie Zhang, Xiaochang Li, Junzhou Chen, Hongjue Zhao, Tianyi Zhou, Chuhang Zou, Lu Gan, Huajie Shao
   Code: nan
+- [ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](http://arxiv.org/abs/2612.34907v1)
+  Aocheng Luo, Shaoan Wang, Shihan Kong, Xiheng Yu, Yifei Wang, Xingyu Chen, Dongyue Li, Weixin Wang, Tingxiang Fan, Junzhi Yu
+  Code: nan
 - [SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation](http://arxiv.org/abs/2612.35137v1)
   Pengteng Li, Ruxue Wen, Xijie Wang, Xiqin Zhou, Dong Fan, Bowen Sun, Mingyang Yang, Hui Xiong
   Code: nan
 - [From Data to Physics to Emergence: A Three-Tier Taxonomy of Artificial Intelligence](http://arxiv.org/abs/2612.34982v1)
   Feng Gao, Yuelong Zhu
-  Code: nan
-- [ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](http://arxiv.org/abs/2612.34907v1)
-  Aocheng Luo, Shaoan Wang, Shihan Kong, Xiheng Yu, Yifei Wang, Xingyu Chen, Dongyue Li, Weixin Wang, Tingxiang Fan, Junzhi Yu
   Code: nan
 - [AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?](http://arxiv.org/abs/2612.35027v1)
   Vasileios Tzouras, Paraskevas Pegios, Lazaros Nalpantidis
@@ -242,9 +242,6 @@ Automatically updated daily.
   Code: nan
 - [TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](http://arxiv.org/abs/2612.32937v2)
   Zhiying Du, Junke Wang, Yaobo Liang, Zhihao Sun, Jiaqi Leng, Haidong Cao, Chengtang Yao, Bei Liu, Ziyi Ye, Jiaolong Yang, Zuxuan Wu
-  Code: nan
-- [NeuroCRISPR: A Weight-Space Programming System via Generalized Schur-Complement Absorption](http://arxiv.org/abs/2612.29914v2)
-  Ziyang Huang, Xuan Yang, Yubin Guo, Kaiming Xu, Jiachen Zeng, Yifei Tong, Dinglong Fang, Wei Yin, Xun Cao, Xiao-Xiao Long
   Code: nan
 
 ### Robot Manipulation
@@ -447,8 +444,8 @@ Automatically updated daily.
 - [AfterImage: Object-Grounded Attention for Vision-Language-Action Policies](http://arxiv.org/abs/2612.34384v1)
   Kai Cheng, Yiyi Liao
   Code: nan
-- [Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies](http://arxiv.org/abs/2612.35054v1)
-  Chongyi Wang, Jianing Liang, Jiacheng Qv, Jiarui Zhu, Xiaoting Ye, Hengyang Zhou, Jianshan Yang, Yipeng Yu, Jian Huang
+- [Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See](http://arxiv.org/abs/2612.35085v1)
+  Chongyi Wang, Jianing Liang, Jiacheng Qv, Jiarui Zhu, Xiaoting Ye, Hengyang Zhou, Yipeng Yu, Jian Huang
   Code: nan
 - [PRIME: Predictive Real-Time Inertial Motion Estimation](http://arxiv.org/abs/2612.34875v1)
   I-Hao Lu, Dongsoo Han
@@ -468,11 +465,11 @@ Automatically updated daily.
 - [HoloAgent-1 Technical Report](http://arxiv.org/abs/2612.35204v1)
   Xiaolin Zhou, Tingyang Xiao, Pengna Li, Jialiang Han, Boyang Yu, Zhijie Ni, Liu Liu, Yucheng Wang, Zhizhong Su
   Code: nan
-- [When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models](http://arxiv.org/abs/2612.35168v1)
-  Xutao Wen, Qianyu Ye, Jingxi Lin, Kai Zhang, Weihao Zhao, Kunyang Lin, Ping Luo
-  Code: nan
 - [EgoWhale: High-Throughput Ego2Robot Data Synthesis](http://arxiv.org/abs/2612.35170v1)
   Qijun He, Youcheng Fang, Binghua Ren, Mingqi Yuan, Jiayu Chen
+  Code: nan
+- [When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models](http://arxiv.org/abs/2612.35168v1)
+  Xutao Wen, Qianyu Ye, Jingxi Lin, Kai Zhang, Weihao Zhao, Kunyang Lin, Ping Luo
   Code: nan
 - [A Cross-Embodiment Agent for Humanoid Loco-Manipulation](http://arxiv.org/abs/2612.35138v1)
   Jun Xue, Wei Zhang
@@ -483,15 +480,9 @@ Automatically updated daily.
 - [Magnetization as a control variable: visual feedback manipulation of soft magnetic structures](http://arxiv.org/abs/2612.34932v1)
   Etienne Buehrle, Mohamed Abou-Taleb, Ahmed Hafez, Burak Arslan, Michael Muehlebach, Buse Aktas
   Code: nan
-- [Self-Fulfilling Views: Robot Policies Act Where They Look, Not on What They See](http://arxiv.org/abs/2612.35085v1)
-  Chongyi Wang, Jianing Liang, Jiacheng Qv, Jiarui Zhu, Xiaoting Ye, Hengyang Zhou, Yipeng Yu, Jian Huang
+- [Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies](http://arxiv.org/abs/2612.35054v1)
+  Chongyi Wang, Jianing Liang, Jiacheng Qv, Jiarui Zhu, Xiaoting Ye, Hengyang Zhou, Jianshan Yang, Yipeng Yu, Jian Huang
   Code: nan
-- [Factored Q-Chunking](http://arxiv.org/abs/2612.30343v2)
-  Zecheng Zhu, Hongze Yu, Stephen James
-  Code: nan
-- [Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness](http://arxiv.org/abs/2612.30218v2)
-  Yuxuan Yan, Shiqi Jiang, Siru Chen, Ruichun Ma, Yifan Yang, Xin Ding, Ting Cao, Qianqian Yang, Zhiguo Shi, Yuanchao Shu
-  Code: https://github.com/I-ESC/Etak
 
 ### Robot Navigation
 
@@ -588,17 +579,11 @@ Automatically updated daily.
 - [Collaborative Embodied Question Answering via Scene-Graph Augmented Memory Probing](http://arxiv.org/abs/2612.33028v2)
   Jiahui He, Yujie Wan, Guoliang Li, Shuai Wang, Kejiang Ye, Chengzhong Xu, Huseyin Arslan
   Code: nan
-- [The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success](http://arxiv.org/abs/2612.30564v2)
-  Kübra Karacan, Lingyun Chen, Sami Haddadin
-  Code: nan
 
 ### Embodied Agents
 
 - [LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence](http://arxiv.org/abs/2612.38897v1)
   Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li, Kaicheng Yang, Yize Liu, Weiyang Jin, Xinjie Zhang, Xiaoyi Zhang, Xiangru Chen, Yifei Shen, Han Wang, Senqiao Yang, Ming Hu, Xiang An, Manyuan Zhang, Liangchen Liu, Ruqi Huang, Zheyu Yang, Zhangquan Chen, Yuwei Niu, Bin Qin, Zimin Ran, Sihan Xu, Zerui Chen, Xiuwei Zhao, Changrui Chen, Dehua Song, Keming Wu, De Song, Mengdi Xu, Zongyuan Ge, Ziwei Liu, Ziyong Feng, Jiankang Deng
-  Code: nan
-- [Exploring Simple Emergent Intelligence through Organic Learning](http://arxiv.org/abs/2612.37237v1)
-  Kristofher Sergio Muñoz Rojas, Sergio Francisco Aguilera Marinovic, Enrique Antonio Lorca Ponce
   Code: nan
 - [Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction](http://arxiv.org/abs/2612.37736v1)
   Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos
@@ -606,17 +591,20 @@ Automatically updated daily.
 - [StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents](http://arxiv.org/abs/2612.37232v1)
   Ruotong Wang
   Code: nan
+- [Exploring Simple Emergent Intelligence through Organic Learning](http://arxiv.org/abs/2612.37237v1)
+  Kristofher Sergio Muñoz Rojas, Sergio Francisco Aguilera Marinovic, Enrique Antonio Lorca Ponce
+  Code: nan
 - [RealArt: Bridging Generation and Reconstruction for Articulated 3D Objects](http://arxiv.org/abs/2612.34728v1)
   Yuxin Yao, Ruining Li, Hirokatsu Kataoka, Joan Lasenby, Shangzhe Wu
   Code: nan
 - [Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment](http://arxiv.org/abs/2612.34431v1)
   Yongzheng Lai, Tao Wang, Kaiyuan Liu, Hengyu Zhang, Daoguo Dong
   Code: nan
-- [Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents](http://arxiv.org/abs/2612.35146v1)
-  Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu, Yikai Zhao, Yuhan Chen, Bo An, Lingkai Kong
-  Code: nan
 - [RoboNemesis: Active Testing of Agentic Robotics](http://arxiv.org/abs/2612.35259v1)
   Cunjun Yu, Yuyao Liu, Anxing Xiao, Yiqing Xu, David Hsu
+  Code: nan
+- [Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents](http://arxiv.org/abs/2612.35146v1)
+  Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu, Yikai Zhao, Yuhan Chen, Bo An, Lingkai Kong
   Code: nan
 - [Measuring progress in embodied AI for autonomous scientific experimentation](http://arxiv.org/abs/2612.35038v1)
   Yuming Fu, Yiming Luo, Lirong Zeng, Feifei Chen, Jiahao Tang, Yixuan Ye, Linjie Li, Yang Bai, Haochen Han, Wenci Xin, Xuehao Tian, Weijia Wu, Alex Jinpeng Wang
@@ -740,9 +728,6 @@ Automatically updated daily.
   Code: nan
 - [OmniCone: Beyond Dense Depth with Compact Panoramic Geometry for Lightweight Omnidirectional Autonomous Flight](http://arxiv.org/abs/2612.33360v2)
   Jianping Li, Pengfei Wan, Shaonan Yu, Zhongyuan Liu, Xinhang Xu, Muqing Cao, Sebastian Scherer, Lihua Xie
-  Code: nan
-- [KDDM: Kuramoto Decision Diffusion Models](http://arxiv.org/abs/2612.29864v2)
-  Xinyu Yuan, Keyu Lin, Zhiye Wang, Yichen Yan, Yan Qiao, Zonghui Wang, Wenzhi Chen
   Code: nan
 
 ## Full Archive
