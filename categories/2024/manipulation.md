@@ -17,6 +17,9 @@
 - [RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields](http://arxiv.org/abs/2412.02818v3)
   Som Sagar, Jiafei Duan, Sreevishakh Vasudevan, Yifan Zhou, Heni Ben Amor, Dieter Fox, Ransalu Senanayake
   Code: nan
+- [It Takes Two: Directable Speech-Conditioned Two-Person Motion Generation](http://arxiv.org/abs/2412.02419v2)
+  Mingyi Shi, Dafei Qin, Leo Ho, Wei Liu, Zhouyingcheng Liao, Junichi Yamagishi, Taku Komura
+  Code: nan
 
 ## November
 
@@ -101,6 +104,12 @@
 - [Active Exploration in Bayesian Model-based Reinforcement Learning for Robot Manipulation](http://arxiv.org/abs/2404.01867v3)
   Carlos Plou, Ana C. Murillo, Ruben Martinez-Cantin
   Code: https://github.com/ropertunizar/BayesianActiveExploration
+
+## March
+
+- [Towards Human-Centered Construction Robotics: A Reinforcement Learning-Driven Companion Robot for Contextually Assisting Carpentry Workers](http://arxiv.org/abs/2403.19060v4)
+  Yuning Wu, Jiaying Wei, Jean Oh, Daniel Cardoso Llach
+  Code: nan
 
 ## February
 

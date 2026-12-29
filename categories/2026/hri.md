@@ -2,10 +2,13 @@
 
 ## December
 
-- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v1)
+- [PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis](http://arxiv.org/abs/2612.44575v1)
+  Naoya Takahashi, Yamen Saraiji, Yin Bi, Christian Conti, Etienne Walther, Hamdi Sahloul, Peter Dürr
+  Code: nan
+- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
   Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
   Code: https://github.com/Alamnoor/EmoGraphNet
-- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
+- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v1)
   Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
   Code: https://github.com/Alamnoor/EmoGraphNet
 - [Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?](http://arxiv.org/abs/2612.34518v1)
@@ -329,11 +332,11 @@
 - [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v4)
   Tongfei Bian, Mathieu Chollet, Tanaya Guha
   Code: nan
-- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v2)
-  Tongfei Bian, Mathieu Chollet, Tanaya Guha
-  Code: nan
 - [Learning to Forget -- Hierarchical Episodic Memory for Lifelong Robot Deployment](http://arxiv.org/abs/2604.11306v2)
   Leonard Bärmann, Joana Plewnia, Alex Waibel, Tamim Asfour
+  Code: nan
+- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v2)
+  Tongfei Bian, Mathieu Chollet, Tanaya Guha
   Code: nan
 - [A Unified Multi-Layer Framework for Skill Acquisition from Imperfect Human Demonstrations](http://arxiv.org/abs/2604.08341v1)
   Zi-Qi Yang, Mehrdad R. Kermani
