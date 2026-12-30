@@ -53,6 +53,9 @@
 - [RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models](http://arxiv.org/abs/2510.06710v3)
   Hongzhi Zang, Mingjie Wei, Si Xu, Yongji Wu, Zhen Guo, Yuanqing Wang, Hao Lin, Peihong Wang, Liangzhi Shi, Yuqing Xie, Zhexuan Xu, Zhihao Liu, Kang Chen, Wenhao Tang, Quanlu Zhang, Weinan Zhang, Chao Yu, Yu Wang
   Code: nan
+- [ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context](http://arxiv.org/abs/2510.04246v3)
+  Huiwon Jang, Sihyun Yu, Heeseung Kwon, Dohyeon Kim, Hojin Jeon, Younggyo Seo, Jinwoo Shin
+  Code: nan
 - [KeySG: Hierarchical Keyframe-Based 3D Scene Graphs](http://arxiv.org/abs/2510.01049v2)
   Abdelrhman Werby, Dennis Rotondi, Fabio Scaparro, Kai O. Arras
   Code: nan
