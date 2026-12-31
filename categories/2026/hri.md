@@ -2,13 +2,16 @@
 
 ## December
 
+- [Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles](http://arxiv.org/abs/2612.48288v1)
+  Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis
+  Code: nan
 - [PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis](http://arxiv.org/abs/2612.44575v1)
   Naoya Takahashi, Yamen Saraiji, Yin Bi, Christian Conti, Etienne Walther, Hamdi Sahloul, Peter Dürr
   Code: nan
-- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
+- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v1)
   Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
   Code: https://github.com/Alamnoor/EmoGraphNet
-- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v1)
+- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
   Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
   Code: https://github.com/Alamnoor/EmoGraphNet
 - [Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?](http://arxiv.org/abs/2612.34518v1)
@@ -122,14 +125,14 @@
 - [Designing Social Robots for Social-Cognition Training with Autistic Adults](http://arxiv.org/abs/2608.18488v1)
   Yuval Zohar, Mordi Benhamou, Guy Laban
   Code: nan
-- [Pluralistic Human-Robot Interaction: Designing for Robot Interaction with Diverse Communities](http://arxiv.org/abs/2608.16049v1)
-  Raj Korpan
-  Code: nan
 - [Design Optimization for Large High-Force Soft Robot Manipulators Under Gravitational Loads](http://arxiv.org/abs/2608.16728v1)
   Isara Cholaseuk, Penelope Llibre, Alexa Kyriacou, Audrey Wang, Akua K. Dickson, Ran Jing, Juan C. Pacheco Garcia, Andrew P. Sabelhaus
   Code: nan
 - [Closing the Affective Loop: Multimodal Speaker-Listener Emotion-Dynamics-Aware Empathetic Social Robots](http://arxiv.org/abs/2608.16686v1)
   Zi Haur Pang, Casey Kennington, Tatsuya Kawahara
+  Code: nan
+- [Pluralistic Human-Robot Interaction: Designing for Robot Interaction with Diverse Communities](http://arxiv.org/abs/2608.16049v1)
+  Raj Korpan
   Code: nan
 - [Manufacturing Complex Airtight Soft Pneumatic Actuators for Soft Robotics: Process Evaluation and Optimization](http://arxiv.org/abs/2608.13233v1)
   Mohammed Abboodi

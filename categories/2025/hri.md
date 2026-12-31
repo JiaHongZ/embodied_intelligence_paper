@@ -38,6 +38,9 @@
 - [Multi-Class Human/Object Detection on Robot Manipulators using Proprioceptive Sensing](http://arxiv.org/abs/2508.02425v2)
   Justin Hehli, Marco Heiniger, Maryam Rezayati, Hans Wernher van de Venn
   Code: nan
+- [Towards Immersive Human-X Interaction: A Real-Time Framework for Physically Plausible Motion Synthesis](http://arxiv.org/abs/2508.02106v2)
+  Kaiyang Ji, Ye Shi, Zichen Jin, Kangyi Chen, Lan Xu, Yuexin Ma, Jingyi Yu, Jingya Wang
+  Code: nan
 
 ## May
 

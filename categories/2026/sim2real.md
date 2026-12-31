@@ -152,6 +152,9 @@
 - [Domain Adaptation with Adaptive Imagination for Visual Reinforcement Learning under Limited Target Data](http://arxiv.org/abs/2606.30192v1)
   Hyunwoo Park, Sang-Hyun Lee
   Code: nan
+- [Physics Models for Sim-to-Real Transfer in Professional-Level Robot Table Tennis](http://arxiv.org/abs/2606.28805v3)
+  Christian Conti, Bilan Yang, Alexander Sigrist, Lorenzo Miele, Yamen Saraiji, Peter Dürr, Naoya Takahashi
+  Code: nan
 - [RobOralScan: Learning Active Intraoral Scanning for Robotic Dental Reconstruction](http://arxiv.org/abs/2606.26955v1)
   Jinhyung Lee, Haeun Yun, Siwon Kim, Gihyun Baek, Sungho Moon, Sehyun Hwang, Sunghoon Im
   Code: nan

@@ -224,18 +224,18 @@
 - [Efficient Domain-Adaptive Multi-Task Dense Prediction with Vision Foundation Models](http://arxiv.org/abs/2509.23626v2)
   Beomseok Kang, Niluthpol Chowdhury Mithun, Mikhail Sizintsev, Han-Pang Chiu, Supun Samarasekera
   Code: nan
+- [Text Slider: Efficient and Plug-and-Play Continuous Concept Control for Image/Video Synthesis via LoRA Adapters](http://arxiv.org/abs/2509.18831v2)
+  Pin-Yen Chiu, I-Sheng Fang, Jun-Cheng Chen
+  Code: nan
 - [VGGT-DP: Generalizable Robot Control via Vision Foundation Models](http://arxiv.org/abs/2509.18778v2)
   Shijia Ge, Yijun Liu, Yinxin Zhang, Shuzhao Xie, Weixiang Zhang, Mingcai Zhou, Zhi Wang
   Code: nan
-- [Text Slider: Efficient and Plug-and-Play Continuous Concept Control for Image/Video Synthesis via LoRA Adapters](http://arxiv.org/abs/2509.18831v2)
-  Pin-Yen Chiu, I-Sheng Fang, Jun-Cheng Chen
+- [GeCCo -- a Generalist Contact-Conditioned Policy for Loco-Manipulation Skills on Legged Robots](http://arxiv.org/abs/2509.17582v2)
+  Vassil Atanassov, Wanming Yu, Siddhant Gangapurwala, James Wilson, Ioannis Havoutis
   Code: nan
 - [FGGS-LiDAR: Ultra-Fast, GPU-Accelerated Simulation from General 3DGS Models to LiDAR](http://arxiv.org/abs/2509.17390v3)
   Junzhe Wu, Yufei Jia, Yiyi Yan, Zhixing Chen, Tiao Tan, Zifan Wang, Guangyu Wang, BoKui Chen, Guyue Zhou
   Code: https://github.com/discoverse-dev/FGGS-LiDAR
-- [GeCCo -- a Generalist Contact-Conditioned Policy for Loco-Manipulation Skills on Legged Robots](http://arxiv.org/abs/2509.17582v2)
-  Vassil Atanassov, Wanming Yu, Siddhant Gangapurwala, James Wilson, Ioannis Havoutis
-  Code: nan
 - [Robot Control Stack: A Lean Ecosystem for Robot Learning at Scale](http://arxiv.org/abs/2509.14932v2)
   Tobias Jülg, Pierre Krack, Seongjin Bien, Yannik Blei, Khaled Gamal, Ken Nakahara, Johannes Hechtl, Roberto Calandra, Wolfram Burgard, Florian Walter
   Code: nan
@@ -272,12 +272,12 @@
 
 ## July
 
-- [Assistax: A Multi-Agent Hardware-Accelerated Reinforcement Learning Benchmark for Assistive Robotics](http://arxiv.org/abs/2507.21638v3)
-  Leonard Hinckeldey, Elliot Fosong, Rimvydas Rubavicius, Elle Miller, Trevor McInroe, Fan Zhang, Patricia Wollstadt, Stefano V. Albrecht, Subramanian Ramamoorthy
-  Code: https://github.com/assistive-autonomy/assistax
 - [UniDomain: Pretraining a Unified PDDL Domain from Real-World Demonstrations for Generalizable Robot Task Planning](http://arxiv.org/abs/2507.21545v3)
   Haoming Ye, Yunxiao Xiao, Cewu Lu, Panpan Cai
   Code: nan
+- [Assistax: A Multi-Agent Hardware-Accelerated Reinforcement Learning Benchmark for Assistive Robotics](http://arxiv.org/abs/2507.21638v3)
+  Leonard Hinckeldey, Elliot Fosong, Rimvydas Rubavicius, Elle Miller, Trevor McInroe, Fan Zhang, Patricia Wollstadt, Stefano V. Albrecht, Subramanian Ramamoorthy
+  Code: https://github.com/assistive-autonomy/assistax
 - [Latent Policy Steering with Embodiment-Agnostic Pretrained World Models](http://arxiv.org/abs/2507.13340v3)
   Yiqi Wang, Mrinal Verghese, Jeff Schneider
   Code: nan
@@ -310,6 +310,9 @@
 
 - [Toward Memory-Aided World Models: Benchmarking via Spatial Consistency](http://arxiv.org/abs/2505.22976v2)
   Kewei Lian, Shaofei Cai, Yilun Du, Yitao Liang
+  Code: nan
+- [LoopNav: Benchmarking Spatial Consistency in World Models](http://arxiv.org/abs/2505.22976v5)
+  Kewei Lian, Shaofei Cai, Yitao Liang, Anji Liu
   Code: nan
 - [ViTaPEs: Visuotactile Position Encodings for Cross-Modal Alignment in Multimodal Transformers](http://arxiv.org/abs/2505.20032v2)
   Fotios Lygerakis, Ozan Özdenizci, Elmar Rückert
