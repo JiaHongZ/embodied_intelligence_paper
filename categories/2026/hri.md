@@ -2,6 +2,15 @@
 
 ## December
 
+- [Continuum Robot Dynamics: Unifying Structures, Coriolis Factorizations, and Efficient Algorithms](http://arxiv.org/abs/2612.50983v1)
+  Caleb Rucker, Samuel Tobin, Carter Hatch, Patrick Wensing
+  Code: nan
+- [docslab: human-robot interaction through documentation](http://arxiv.org/abs/2612.50845v1)
+  Scott C. Livingston
+  Code: nan
+- [SafeRuna: A Benchmark for Safe Robot Motion Execution under Dynamic Human Intrusions](http://arxiv.org/abs/2612.50642v1)
+  Sen Peng, Xin Ma, Hu Li, Yue Cheng, Junfan Lin, Hui Li, Runhao Zeng, Jianqiang Li, Changxin Huang
+  Code: nan
 - [Modelling upper-limb task-space motion trajectories via elliptic paths and dynamical-system-generated velocity profiles](http://arxiv.org/abs/2612.48288v1)
   Tim Sziburis, Susanne Blex, Tobias Glasmachers, Ioannis Iossifidis
   Code: nan
@@ -11,12 +20,12 @@
 - [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v1)
   Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
   Code: https://github.com/Alamnoor/EmoGraphNet
-- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
-  Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
-  Code: https://github.com/Alamnoor/EmoGraphNet
 - [Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?](http://arxiv.org/abs/2612.34518v1)
   Ricardo Santana, Ekaterina Torubarova, Julia Uddén, Andre Pereira
   Code: nan
+- [Fairness-Auditable Lightweight Emotion GraphNet for Real-Time Affective Human-Robot Interaction](http://arxiv.org/abs/2612.34701v2)
+  Alam Noor, Mohamed Daoudi, Muhammad Ali Farooq
+  Code: https://github.com/Alamnoor/EmoGraphNet
 - [Generalized Mean Reflected Mass for Subspace-Aware Robot Motion and Impact Evaluation](http://arxiv.org/abs/2612.28982v1)
   Chaoyue Fei, Hafsa Nouhi, Gaoyuan Liu, Tom Lefebvre, Bram Vanderborght, Frederik Ostyn, Guillaume Crevecoeur, Greet Van de Perre
   Code: nan
@@ -65,10 +74,10 @@
 - [Ego4WAM: What Matters When Scaling Egocentric Human Data for Robot Learning?](http://arxiv.org/abs/2609.40341v1)
   Zhihao Sun, Liu Liu, Xinjiang Wang, Haoyi Jiang, Wei Feng, Huiqiang Zhang, Xiaosong Jia, Zhizhong Su, Zuxuan Wu
   Code: nan
-- [CoBrush: A Hierarchical Planning Framework for Human-Robot Co-Painting](http://arxiv.org/abs/2609.35476v2)
+- [CoBrush: A Hierarchical Planning Framework for Human-Robot Co-Painting](http://arxiv.org/abs/2609.35476v1)
   Dantong Qin, Yike Guo, Qinlin Liu, Alessandro Bozzon, Pan Wang
   Code: nan
-- [CoBrush: A Hierarchical Planning Framework for Human-Robot Co-Painting](http://arxiv.org/abs/2609.35476v1)
+- [CoBrush: A Hierarchical Planning Framework for Human-Robot Co-Painting](http://arxiv.org/abs/2609.35476v2)
   Dantong Qin, Yike Guo, Qinlin Liu, Alessandro Bozzon, Pan Wang
   Code: nan
 - [OREN-X: Octree Residual Network for Real-Time Multi-Modal Mapping](http://arxiv.org/abs/2609.29157v1)
@@ -173,14 +182,14 @@
 - [Anatomy of Uncertainty: Expressive Descriptors of Robotic Manipulator Motion for Non-verbal Communication in Human-Robot Collaboration](http://arxiv.org/abs/2607.13696v1)
   Ridhima Bector, Souravik Dutta, Poornima Ramachandran, Ree Yan Yeoh, Jui Hien Tan, Domenico Campolo, Bernhard Johannes Schmitt
   Code: nan
-- [ERR@HRI 3.0 Challenge: Multimodal Detection of Errors and Anticipation in Human-Robot Interactions](http://arxiv.org/abs/2607.11570v1)
-  Maria Teresa Parreira, Micol Spitale, Maia Stiber, Shiye Cao, Amama Mahmood, Chien-Ming Huang, Hatice Gunes, Wendy Ju
-  Code: nan
 - [Casting Everything to Online API Services? A Survey of Integrating Localized Speech Recognition Models in Robotic Systems](http://arxiv.org/abs/2607.11792v1)
   Sheng Li, Jing Li, Felix Schijve, Jun Hu, Emilia Barakova
   Code: nan
 - [Breaking the 15% Barrier: A Real-World Data-Driven System for Proactive Social Robot Triggered by User Nonverbal Cues](http://arxiv.org/abs/2607.11633v1)
   Yuga Yano, Yuki Okafuji, Ryo Miyoshi, Sanae Yamashita, Yoshiki Ohira
+  Code: nan
+- [ERR@HRI 3.0 Challenge: Multimodal Detection of Errors and Anticipation in Human-Robot Interactions](http://arxiv.org/abs/2607.11570v1)
+  Maria Teresa Parreira, Micol Spitale, Maia Stiber, Shiye Cao, Amama Mahmood, Chien-Ming Huang, Hatice Gunes, Wendy Ju
   Code: nan
 - [A New Human-Likeness and Comfort Index for Robot Movements Along Prescribed Paths](http://arxiv.org/abs/2607.08620v1)
   Rosanna Coccaro, Enrico Ferrentino, Antonio Parziale, Angelo Marcelli, Pasquale Chiacchio
@@ -215,23 +224,23 @@
 - [When Robots Rate Their Own Interactions: Engagement Validity and the Strangeness Failure](http://arxiv.org/abs/2606.23339v1)
   Victor Lockwood, Hasan Mahmud, Mohammad Javad Khojasteh, Prabu David, Jamison Heard
   Code: nan
-- [Robust Assembly State Reasoning from Action Recognition for Human-Robot Collaboration](http://arxiv.org/abs/2606.20150v1)
-  James Fant-Male, Roel Pieters
-  Code: nan
 - [Co-policy: Responsive Human-Robot Co-Creation for Musical Performances](http://arxiv.org/abs/2606.19914v1)
   Xuetao Li, Wenke Huang, Mang Ye, Zijian Liu, Jinhua Xie, Jifeng Xuan, Miao Li
   Code: nan
-- [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](http://arxiv.org/abs/2606.18836v3)
-  Taewoon Kim, Emma van Zoelen, Mark Neerincx
+- [Robust Assembly State Reasoning from Action Recognition for Human-Robot Collaboration](http://arxiv.org/abs/2606.20150v1)
+  James Fant-Male, Roel Pieters
   Code: nan
 - [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](http://arxiv.org/abs/2606.18836v2)
   Taewoon Kim, Emma van Zoelen, Mark Neerincx
   Code: nan
-- [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](http://arxiv.org/abs/2606.18836v1)
+- [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](http://arxiv.org/abs/2606.18836v3)
   Taewoon Kim, Emma van Zoelen, Mark Neerincx
   Code: nan
 - [Seeing Through Occlusion: Deterministic Arm Kinematic Correction for Robot Teleoperation](http://arxiv.org/abs/2606.19240v1)
   Thomas M. Kwok, Nicholas Koenig, Yue Hu
+  Code: nan
+- [Improving Human-Robot Teamwork in Urban Search and Rescue Through Episodic Memory of Prior Collaboration](http://arxiv.org/abs/2606.18836v1)
+  Taewoon Kim, Emma van Zoelen, Mark Neerincx
   Code: nan
 - [Learn to Quantify Social Interaction with Constraints for Pedestrian Walking](http://arxiv.org/abs/2606.17897v1)
   Xiaodan Shi
@@ -323,22 +332,22 @@
 - [SocialMirror: Reconstructing 3D Human Interaction Behaviors from Monocular Videos with Semantic and Geometric Guidance](http://arxiv.org/abs/2604.13581v1)
   Qi Xia, Peishan Cong, Ziyi Wang, Yujing Sun, Qin Sun, Xinge Zhu, Mao Ye, Ruigang Yang, Yuexin Ma
   Code: nan
-- [Safe reinforcement learning with online filtering for fatigue-predictive human-robot task planning and allocation in production](http://arxiv.org/abs/2604.12667v1)
-  Jintao Xue, Xiao Li, Nianmin Zhang
-  Code: nan
 - [Designing for Error Recovery in Human-Robot Interaction](http://arxiv.org/abs/2604.12473v1)
   Christopher D. Wallbridge, Erwin Jose Lopez Pulgarin
   Code: nan
 - [Safe reinforcement learning with online filtering for fatigue-predictive human-robot task planning and allocation in production](http://arxiv.org/abs/2604.12667v2)
   Jintao Xue, Xiao Li, Nianmin Zhang
   Code: nan
-- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v4)
+- [Safe reinforcement learning with online filtering for fatigue-predictive human-robot task planning and allocation in production](http://arxiv.org/abs/2604.12667v1)
+  Jintao Xue, Xiao Li, Nianmin Zhang
+  Code: nan
+- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v2)
   Tongfei Bian, Mathieu Chollet, Tanaya Guha
   Code: nan
 - [Learning to Forget -- Hierarchical Episodic Memory for Lifelong Robot Deployment](http://arxiv.org/abs/2604.11306v2)
   Leonard Bärmann, Joana Plewnia, Alex Waibel, Tamim Asfour
   Code: nan
-- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v2)
+- [Teaching Robots to Interpret Social Interactions through Lexically-guided Dynamic Graph Learning](http://arxiv.org/abs/2604.10895v4)
   Tongfei Bian, Mathieu Chollet, Tanaya Guha
   Code: nan
 - [A Unified Multi-Layer Framework for Skill Acquisition from Imperfect Human Demonstrations](http://arxiv.org/abs/2604.08341v1)
@@ -380,10 +389,10 @@
 - [Make Tracking Easy: Neural Motion Retargeting for Humanoid Whole-body Control](http://arxiv.org/abs/2603.22201v1)
   Qingrui Zhao, Kaiyue Yang, Xiyu Wang, Shiqi Zhao, Yi Lu, Xinfang Zhang, Wei Yin, Qiu Shen, Xiao-Xiao Long, Xun Cao
   Code: nan
-- ["You've got a friend in me": Co-Designing a Peer Social Robot for Young Newcomers' Language and Cultural Learning](http://arxiv.org/abs/2603.18804v1)
+- ["You've got a friend in me": Co-Designing a Peer Social Robot for Young Newcomers' Language and Cultural Learning](http://arxiv.org/abs/2603.18804v3)
   Neil Fernandes, Cheng Tang, Tehniyat Shahbaz, Alex Hauschildt, Emily Davies-Robinson, Yue Hu, Kerstin Dautenhahn
   Code: nan
-- ["You've got a friend in me": Co-Designing a Peer Social Robot for Young Newcomers' Language and Cultural Learning](http://arxiv.org/abs/2603.18804v3)
+- ["You've got a friend in me": Co-Designing a Peer Social Robot for Young Newcomers' Language and Cultural Learning](http://arxiv.org/abs/2603.18804v1)
   Neil Fernandes, Cheng Tang, Tehniyat Shahbaz, Alex Hauschildt, Emily Davies-Robinson, Yue Hu, Kerstin Dautenhahn
   Code: nan
 - [RoboForge: Cross-space Motion Refinement for Physically Executable Humanoid Whole-body Tracking](http://arxiv.org/abs/2603.17927v3)
@@ -410,10 +419,10 @@
 - [SUBTA: A Framework for Supported User-Guided Bimanual Teleoperation in Structured Assembly](http://arxiv.org/abs/2603.10459v1)
   Xiao Liu, Prakash Baskaran, Songpo Li, Simon Manschitz, Wei Ma, Dirk Ruiken, Soshi Iba
   Code: nan
-- [Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency](http://arxiv.org/abs/2603.09798v1)
+- [Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency](http://arxiv.org/abs/2603.09798v2)
   Zhaofeng Shi, Heqian Qiu, Lanxiao Wang, Qingbo Wu, Fanman Meng, Lili Pan, Hongliang Li
   Code: https://github.com/ZhaofengSHI/DCPGN}{https://github.com/ZhaofengSHI/DCPGN}
-- [Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency](http://arxiv.org/abs/2603.09798v2)
+- [Test-time Ego-Exo-centric Adaptation for Action Anticipation via Multi-Label Prototype Growing and Dual-Clue Consistency](http://arxiv.org/abs/2603.09798v1)
   Zhaofeng Shi, Heqian Qiu, Lanxiao Wang, Qingbo Wu, Fanman Meng, Lili Pan, Hongliang Li
   Code: https://github.com/ZhaofengSHI/DCPGN}{https://github.com/ZhaofengSHI/DCPGN}
 - [POIROT: Investigating Direct Tangible vs. Digitally Mediated Interaction and Attitude Moderation in Multi-party Murder Mystery Games](http://arxiv.org/abs/2603.08136v1)

@@ -62,6 +62,9 @@
 - [Mamba Policy: Towards Efficient 3D Diffusion Policy with Hybrid Selective State Models](http://arxiv.org/abs/2409.07163v3)
   Jiahang Cao, Qiang Zhang, Jingkai Sun, Jiaxu Wang, Hao Cheng, Yulin Li, Jun Ma, Kun Wu, Zhiyuan Xu, Yecheng Shao, Wen Zhao, Gang Han, Yijie Guo, Renjing Xu
   Code: nan
+- [OneEdit: A Neural-Symbolic Collaboratively Knowledge Editing System](http://arxiv.org/abs/2409.07497v2)
+  Zekun Xi, Ningyu Zhang, Yujie Luo, Peng Wang, Bozhong Tian, Yunzhi Yao, Jintian Zhang, Shumin Deng, Mengshu Sun, Lei Liang, Zhiqiang Zhang, Xiaowei Zhu, Jun Zhou, Huajun Chen
+  Code: nan
 
 ## August
 
